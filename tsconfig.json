@@ -19,7 +19,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@cmp/*": ["./src/components/*"],
+      "@lib/*": ["./lib/*"]
     }
   },
   "include": [

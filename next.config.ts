@@ -5,6 +5,14 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   images: {
     unoptimized: false,
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "placehold.co",
+        port: "",
+        pathname: "/**",
+      },
+    ],
   },
 };
 
